@@ -1,0 +1,9 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export HERD_PHP_82_INI_SCAN_DIR:/Users/wgriffioen/Library/Application\x20Support/Herd/config/php/82/
+SETUVAR --export HERD_PHP_83_INI_SCAN_DIR:/Users/wgriffioen/Library/Application\x20Support/Herd/config/php/83/
+SETUVAR --export HERD_PHP_84_INI_SCAN_DIR:/Users/wgriffioen/Library/Application\x20Support/Herd/config/php/84/
+SETUVAR --export HERD_PHP_85_INI_SCAN_DIR:/Users/wgriffioen/Library/Application\x20Support/Herd/config/php/85/
+SETUVAR --export PYENV_ROOT:/Users/wgriffioen/\x2epyenv
+SETUVAR __fish_initialized:4300
+SETUVAR fish_user_paths:/Applications/Postgres\x2eapp/Contents/Versions/17/bin\x1e/Users/wgriffioen/\x2ecomposer/vendor/bin\x1e/Users/wgriffioen/\x2ebin\x1e/Users/wgriffioen/Library/Application\x20Support/JetBrains/Toolbox/scripts\x1e/opt/homebrew/opt/mysql\x2dclient/bin\x1e/Users/wgriffioen/Library/Application\x20Support/Herd/bin\x1e/opt/homebrew/bin\x1e/Applications/Ghostty\x2eapp/Contents/MacOS

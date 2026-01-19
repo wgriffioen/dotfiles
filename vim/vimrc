@@ -1,0 +1,89 @@
+set nocompatible
+filetype off
+
+" Plugins {{{
+
+set rtp+=~/.config/vim/bundle/Vundle.vim
+
+call vundle#begin('~/.config/vim/bundle/')
+
+Plugin 'VundleVim/Vundle.vim'
+Plugin 'ctrlpvim/ctrlp.vim'
+Plugin 'scrooloose/nerdtree'
+Plugin 'bling/vim-airline'
+Plugin 'airblade/vim-gitgutter'
+Plugin 'vim-airline/vim-airline-themes'
+
+call vundle#end()
+
+filetype plugin indent on
+
+" }}}
+
+" Colors {{{
+
+syntax enable
+set t_Co=256
+
+" }}}
+
+" UI Configuration {{{
+
+set number
+set showcmd
+
+filetype indent on
+set showmatch
+set lazyredraw
+
+" }}}
+
+" Searching {{{
+
+set incsearch                       " Search as characters are entered
+set hlsearch                        " Highlight search results
+" Shortcut to clear highlighting
+nnoremap <leader>n :nohlsearch<CR>
+
+" }}}
+
+" Folding {{{
+
+autocmd FileType vim setlocal foldmethod=marker
+
+" }}}
+
+" Indentation settings {{{
+set expandtab
+set tabstop=4
+set shiftwidth=4
+set autoindent
+set smartindent
+
+" }}}
+
+" Keymaps {{{
+
+let mapleader=" "
+
+" }}}
+
+" Plugin specific settings {{{1
+
+" CtrlP Settings {{{2
+
+nnoremap <leader>p :CtrlP<CR>
+let g:ctrlp_match_window = 'bottom,order:ttb'
+let g:ctrlp_switch_buffer = 0
+let g:ctrlp_working_path_mode = 0
+let g:ctrlp_user_command = 'ag %s -l --nocolor --hidden -g ""'
+
+" }}}
+
+" NerdTree {{{2
+
+map <C-n> :NERDTreeToggle<CR>
+
+" }}}
+
+" }}}

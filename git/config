@@ -1,0 +1,55 @@
+[user]
+	name = Wim Griffioen
+	email = wim@griffioen.me
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIEBNfdjeOOcg+p+iSwv3FmzzL5IHv/gwsYN9rnCaGiq
+
+[alias]
+	co = checkout
+	ci = commit
+	st = status
+	br = branch
+	hist = log --pretty=format:\"%h %ad | %s%d [%an]\" --graph --date=short
+
+[branch]
+	sort = -committerdate
+
+[core]
+	excludesfiles = ~/.config/git/ignore
+	autocrlf = input
+
+[commit]
+	gpgsign = true
+	verbose = true
+
+[diff]
+	context = 10
+
+[gpg]
+	format = ssh
+
+[gpg "ssh"]
+	program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
+
+[init]
+	defaultBranch = main
+
+[merge]
+	conflictstyle = diff3
+	tool = vimdiff
+
+[push]
+	autoSetupRemote = true
+
+[rebase]
+	autosquash = true
+	autostash = true
+
+[filter "lfs"]
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+
+[url "git@github.com:"]
+	insteadOf = "https://github.com/"
+
