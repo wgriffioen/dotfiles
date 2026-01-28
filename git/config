@@ -53,3 +53,5 @@
 [url "git@github.com:"]
 	insteadOf = "https://github.com/"
 
+[includeIf "gitdir:~/Developer/Command-G/"]
+    path = ~/.config/git/command-g
