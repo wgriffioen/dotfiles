@@ -4,6 +4,7 @@ brew "git"
 brew "htop"
 brew "mailpit"
 brew "tmux"
+brew "uv"
 brew "vim"
 
 cask "font-jetbrains-mono-nerd-font"
