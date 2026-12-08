@@ -2,3 +2,5 @@
 .valetphprc
 .idea
 
+
+**/.claude/settings.local.json
